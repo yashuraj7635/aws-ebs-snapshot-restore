@@ -1,0 +1,16 @@
+# AWS Private Key
+*.pem
+
+# VS Code Settings
+.vscode/
+
+# Windows Thumbnail Cache
+Thumbs.db
+
+# Log Files
+*.log
+
+# Temporary Files
+*.tmp
+*.temp
+
